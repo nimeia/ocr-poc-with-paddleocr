@@ -1,0 +1,35 @@
+{
+  "file": "samples\\test.png",
+  "engine": "tesseract",
+  "warmup": 2,
+  "runs": 10,
+  "avg_ms": {
+    "total": 1181.3,
+    "read": 13.7,
+    "preprocess": 186.9,
+    "debug_save": 0.0,
+    "ocr": 973.5,
+    "postprocess": 0.0,
+    "wall": 1183.3
+  },
+  "min_ms": {
+    "total": 1140,
+    "read": 13,
+    "preprocess": 167,
+    "debug_save": 0,
+    "ocr": 950,
+    "postprocess": 0,
+    "wall": 1142
+  },
+  "max_ms": {
+    "total": 1202,
+    "read": 15,
+    "preprocess": 214,
+    "debug_save": 0,
+    "ocr": 989,
+    "postprocess": 0,
+    "wall": 1204
+  },
+  "avg_blocks": 214.0,
+  "avg_errors": 0.0
+}

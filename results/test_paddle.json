@@ -1,0 +1,37 @@
+{
+  "file": "/mnt/data/ocr-poc-fix2/samples/test.png",
+  "meta": {
+    "path": "/mnt/data/ocr-poc-fix2/samples/test.png",
+    "width": 1796,
+    "height": 1140
+  },
+  "timing_ms": {
+    "total": 76,
+    "read": 74,
+    "preprocess": 0,
+    "debug_save": 0,
+    "ocr": 0,
+    "postprocess": 0
+  },
+  "engine": {
+    "name": "paddleocr",
+    "min_conf": 40.0,
+    "max_side": 1600,
+    "lang": "ch",
+    "model_preset": "server",
+    "use_doc_orientation_classify": false,
+    "use_doc_unwarping": false,
+    "use_textline_orientation": false
+  },
+  "blocks": [],
+  "text": "",
+  "errors": [
+    {
+      "code": "PADDLEOCR_NOT_INSTALLED",
+      "message": "PaddleOCR is not installed.",
+      "detail": "ImportError('paddleocr is not installed')",
+      "hint": "Install: pip install paddlepaddle && pip install \"paddleocr[all]\""
+    }
+  ],
+  "diagnostics": []
+}
